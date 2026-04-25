@@ -108,7 +108,7 @@ double impuesto = config.getImpuesto();
 
 ## 📊 Diagrama UML
 
-mermaid```
+```mermaid
 classDiagram
 
 %% =======================
