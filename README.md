@@ -41,34 +41,6 @@ Sistema de gestión de pedidos que integra cinco patrones de diseño para crear 
   - `RetryDecorator`: Agrega reintentos automáticos
 - **Propósito:** Extender funcionalidades dinámicamente sin crear múltiples subclases
 
-## 📁 Estructura del Proyecto
-src/
-├── singleton/
-│   └── ConfiguracionSistema.java
-├── strategy/
-│   ├── EstrategiaEnvio.java
-│   ├── EnvioEstandar.java
-│   ├── EnvioExpress.java
-│   └── EnvioProgramado.java
-├── factory/
-│   ├── Pedido.java
-│   ├── PedidoNacional.java
-│   ├── PedidoInternacional.java
-│   └── PedidoFactory.java
-├── observer/
-│   ├── Observer.java
-│   ├── Subject.java
-│   ├── Cliente.java
-│   └── Logistica.java
-├── decorator/
-│   ├── Notificacion.java
-│   ├── NotificacionBase.java
-│   ├── NotificacionDecorator.java
-│   ├── LoggingDecorator.java
-│   ├── EncryptionDecorator.java
-│   └── RetryDecorator.java
-└── Main.java
-
 ## 🚀 Cómo Ejecutar
 
 ### Compilar
@@ -136,6 +108,7 @@ double impuesto = config.getImpuesto();
 
 ## 📊 Diagrama UML
 
+mermaid```
 classDiagram
 
 %% =======================
@@ -298,6 +271,7 @@ NotificacionDecorator <|-- EncryptionDecorator
 NotificacionDecorator <|-- RetryDecorator
 
 NotificacionDecorator --> Notificacion : wraps
+```
 
 ## ✅ Requisitos Cumplidos
 
